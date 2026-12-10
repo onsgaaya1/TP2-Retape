@@ -1,1 +1,3 @@
 Action GetProductById ajoutée
+Routes : create-product et get-all-products
+Routes : create-product et get-all-products
